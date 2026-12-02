@@ -1,0 +1,6 @@
+print("Hello World!!!")
+print("\n by Dinesh")
+print(type(1234))
+print(int(1234)+int(13434))
+print(15//3)
+print(2**4)
